@@ -1,4 +1,4 @@
-# 💰 Conversor de Moedas Pro (Real, Dólar, Euro, Libra e Iene)
+# 💰 Conversor de Moedas Pro (Real, Dólar, Euro e muito mais)
 
 ![Status do Projeto](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
 ![Licença](https://img.shields.io/badge/License-MIT-yellow.svg)
