@@ -20,7 +20,7 @@ Este é um conversor de moedas moderno e responsivo que consome dados em tempo r
 * 💴 Iene Japonês (JPY)
 * 💶 Peso Argentino (ARS)
 * 💵 Rand Sul-Africano (ZAR)
-
+* 💴 Rúpia Indiana (INR)
 ---
 
 ## 🛠️ Tecnologias Utilizadas
